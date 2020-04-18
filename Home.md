@@ -1,10 +1,12 @@
-Welcome to the EconomiaPoliticadaPandemia wiki!
+### Seja bem vinda(o) a Wiki Economia Política da Pandemia!
 
-Wiki de organização do compêndio a ser produzido pela turma 2020.1 da disciplina "EPM-401 - ECONOMIA POLÍTICA CLÁSSICA" da PÓS-GRADUAÇÃO EM ECONOMIA POLÍTICA MUNDIAL - UFABC
+![](https://mronline.org/wp-content/uploads/2020/04/covid19-cases-global.png)
 
-Wiki servirá de apoio para as referências e eventuais debates sobre os ensaios que serã
+Organização do compêndio a ser produzido pela turma 2020.1 da disciplina "EPM-401 - ECONOMIA POLÍTICA CLÁSSICA" da PÓS-GRADUAÇÃO EM ECONOMIA POLÍTICA MUNDIAL - UFABC
 
-Para quem está chegando no jogo, siga o roteiro!
+Esta wiki servirá de apoio para as referências e eventuais debates sobre os ensaios que serão publicados. 
+
+### Para quem está chegando no jogo, siga o roteiro!
 
 1º) Ler os seguintes textos básicos (orientação do compêndio):
 
