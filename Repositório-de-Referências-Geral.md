@@ -2,9 +2,6 @@
 
 ### Referências Trabalhadas (com descrição do que é relevante)
 
-Toda atenção básica tá aprendendo os procedimentos de entubacao e questões médicas mais de emergência, mas não vai ter respirador pra o tanto de médico qualificado pra entubar pacientes. Como a China tem o monopólio da produção industrial e deixou geral refém e sem ter muito o que fazer. Um bom texto sobre esse assunto. Just in time. Ninguém tem estoque
-https://fivethirtyeight.com/features/how-covid-19-is-wreaking-havoc-on-our-ability-to-make-things-including-vaccines/amp/?__twitter_impression=true
-
 ### Referências Brutas (pouca descrição e/ou só o link)
 
 ## Artigos
@@ -15,16 +12,31 @@ https://fivethirtyeight.com/features/how-covid-19-is-wreaking-havoc-on-our-abili
 
 ### Referências Brutas (pouca descrição e/ou só o link)
 
+https://www.counterpunch.org/2020/03/25/covid-19-and-the-death-of-connectivity/ ou http://www.sinpermiso.info/textos/codvid-19-y-la-muerte-de-la-conectividad (do Walden Bello)
+
+https://www.counterpunch.org/2020/03/27/why-the-coronavirus-pandemic-poses-fundamental-challenges-to-all-societies/ (do Prabir Purkayastha, matéria excelente e de uma ótica da India). Vou dar um jeito de traduzir.
+
+https://mronline.org/2020/03/24/an-often-overlooked-region-of-india-is-a-beacon-to-the-world-for-taking-on-the-coronavirus/ (do Vijay Prashad, muito interessante, como o governo de esquerda de Kerala antecipou a epidemia....)
+
+https://mronline.org/2020/03/27/we-wont-go-back-to-normal-because-normal-was-the-problem/ (outra do Vijay, pegando grafiti de Hong Kong...)
+
+https://www.counterpunch.org/2020/03/27/covid-19-the-exponential-function-and-human-the-survival/ (o problema de pensar com as ferramentas estatísticas, que me permitiu antecipar a pandemia chegando aqui e que deveria permitir à humanidade enfrentar a crise ambiental....)
+
+https://www.theguardian.com/commentisfree/2020/mar/29/coronavirus-fears-rediscover-utopian-hopes-connected-world (papel positivo que pode ter o digital)
+
+http://www.sinpermiso.info/textos/confinados (do Michael Roberts, que imagino o Eleutério vai traduzir).
+
+https://monthlyreview.org/2020/03/27/covid-19-and-circuits-of-capital/
+
+https://www.theguardian.com/commentisfree/2020/mar/27/coronavirus-politics-lockdown-hobbes 
+
+https://monthlyreview.org/2000/09/01/is-capitalism-a-disease/ (do Richard Levins, que morreu em 2016, mas era um importante epidemiologista de esquerda. Foi com o Lewontin, o autor da mais importante crítica ao deterninismo genético - Not in our genes...)
+
+https://mronline.org/2020/03/25/what-the-government-needs-to-do-next/ (o James Galbrait, filho do Kenneth, sobre como organizar uma economia de guerra contra a pandemia, revivendo a mobilização e enquadramento governamental das empresas pelo governo, como na II GM); um complemento é https://mronline.org/2020/03/25/some-basic-lessons-from-the-pandemic/ (para a India...)
+
 Sobre diversos modelos e desconfinamento Le MOnde https://www.lemonde.fr/les-decodeurs/article/2020/04/07/les-enjeux-du-deconfinement-expliques-en-schemas_6035827_4355770.html
 
-How can coronavirus models get it so wrong?
-https://www.theguardian.com/world/2020/apr/07/how-can-coronavirus-models-get-it-so-wrong?CMP=Share_iOSApp_Other
-
-Poluição do ar é fator tbm https://www.theguardian.com/environment/2020/apr/07/air-pollution-linked-to-far-higher-covid-19-death-rates-study-finds?CMP=Share_iOSApp_Other
-Poluição do ar como fator de risco 
-
-Sobre hecatombe no Reino Unido
-Coronavirus: UK will have Europe's worst death toll, says study
+Sobre hecatombe no Reino Unido Coronavirus: UK will have Europe's worst death toll, says study
 https://www.theguardian.com/world/2020/apr/07/uk-will-be-europes-worst-hit-by-coronavirus-study-predicts?CMP=Share_iOSApp_Other
 
 Artigo / Modelo mortes etc nos EUA e UK
