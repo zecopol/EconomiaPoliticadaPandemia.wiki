@@ -4,7 +4,7 @@
 
 ### Referências Brutas (pouca descrição e/ou só o link)
 
-## Artigos
+## Artigos Acadêmicos
 ### Referências Trabalhadas (com descrição do que é relevante)
 
 Toda atenção básica tá aprendendo os procedimentos de entubacao e questões médicas mais de emergência, mas não vai ter respirador pra o tanto de médico qualificado pra entubar pacientes. Como a China tem o monopólio da produção industrial e deixou geral refém e sem ter muito o que fazer. Um bom texto sobre esse assunto. Just in time. Ninguém tem estoque
