@@ -1,7 +1,7 @@
 ## Livros
 
 ### Referências Trabalhadas (com descrição do que é relevante)
-Sopa de Wuhan. 2020 Es una compilación de pensamiento contemporáneo en torno al COVID 19 y las realidades que se despliegan a lo largo del globo. Reúne la producción filosófica (en clave ensayística, periodística, literaria, etc.) que se publicó a lo largo de un mes –entre el 26 de febrero y el 28 de marzo de 2020–. La antología presenta a pensadores y pensadoras de Alemania, Italia, Francia, España, EEUU, Corea del Sur, Eslovenia, Bolivia, Uruguay y Chile. Link: 
+Sopa de Wuhan. 2020 Es una compilación de pensamiento contemporáneo en torno al COVID 19 y las realidades que se despliegan a lo largo del globo. Reúne la producción filosófica (en clave ensayística, periodística, literaria, etc.) que se publicó a lo largo de un mes –entre el 26 de febrero y el 28 de marzo de 2020–. La antología presenta a pensadores y pensadoras de Alemania, Italia, Francia, España, EEUU, Corea del Sur, Eslovenia, Bolivia, Uruguay y Chile. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/Sopa%20de%20Wuhan%20ASPO.pdf.pdf.pdf.pdf
 
 ### Referências Brutas (pouca descrição e/ou só o link)
 
