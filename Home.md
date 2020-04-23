@@ -13,6 +13,6 @@ Esta wiki servirá de apoio para as referências e eventuais debates sobre os en
 - 
 
 2º) Fazer o exercício de reflexão proposto pelo Bruno Latour através do seguinte texto (registre suas respostas, de preferência):
-- Latour, Bruno 2020. "Imaginar gestos que barrem o retorno da produção pré-crise". AOC, 29 de março de 2020. Link: 
+- Latour, Bruno 2020. "Imaginar gestos que barrem o retorno da produção pré-crise". AOC, 29 de março de 2020. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/2020_03_29%20Latour%20-%20Imaginar%20gestos%20que%20barrem%20(1).pdf 
 
 3º) Pendurar um tema (ou projeto) na wiki criando uma nova página.
