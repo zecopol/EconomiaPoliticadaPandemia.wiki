@@ -9,7 +9,7 @@ Esta wiki servirá de apoio para as referências e eventuais debates sobre os en
 ### Para quem está chegando no jogo, siga o roteiro!
 
 1º) Ler os seguintes textos básicos (orientação do compêndio):
-- Mike Davis "Bablavla Marx RFavela Pandemia Desigualdade" link soadfjsdçojfsdç.com.br
+- Mike Davis "A crise do coronavírus é um monstro alimentado pelo capitalismo" in DAVIS, Mike, et al: Coronavírus e a luta de classes. Terra sem Amos: Brasil, 2020. Link:
 - 
 
 2º) Fazer o exercício de reflexão proposto pelo Bruno Latour através do seguinte texto (registre suas respostas, de preferência):
