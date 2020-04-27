@@ -10,7 +10,9 @@ Esta wiki servirá de apoio para as referências e eventuais debates sobre os en
 
 1º) Ler os seguintes textos básicos (orientação do compêndio):
 - Mike Davis "A crise do coronavírus é um monstro alimentado pelo capitalismo" in DAVIS, Mike, et al: Coronavírus e a luta de classes. Terra sem Amos: Brasil, 2020. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/coronav%C3%ADrus-e-a-luta-de-classes-tsa.pdf.pdf.pdf
-- 
+- Coletivo Chuang. "Contágio social: Coronavírus e a luta de classes microbiológica na China". São Paulo: Veneta, 2020. 
+- Elias Jabbour. "A China (muito) além da “Sopa de Wuhan”. Observatório da Economia Contemporânea. Le Monde Diplomatique Brasil. 17 de Abril de 2020. Link: https://diplomatique.org.br/a-china-muito-alem-da-sopa-de-wuhan/
+
 
 2º) Fazer o exercício de reflexão proposto pelo Bruno Latour através do seguinte texto (registre suas respostas, de preferência):
 - Latour, Bruno 2020. "Imaginar gestos que barrem o retorno da produção pré-crise". AOC, 29 de março de 2020. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/2020_03_29%20Latour%20-%20Imaginar%20gestos%20que%20barrem%20(1).pdf 
