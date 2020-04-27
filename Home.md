@@ -11,6 +11,7 @@ Esta wiki servirá de apoio para as referências e eventuais debates sobre os en
 1º) Ler os seguintes textos básicos (orientação do compêndio):
 - Mike Davis "A crise do coronavírus é um monstro alimentado pelo capitalismo" in DAVIS, Mike, et al: Coronavírus e a luta de classes. Terra sem Amos: Brasil, 2020. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/coronav%C3%ADrus-e-a-luta-de-classes-tsa.pdf.pdf.pdf
 - Coletivo Chuang. "Contágio social: Coronavírus e a luta de classes microbiológica na China". São Paulo: Veneta, 2020. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/Contagio-Social-Coletivo-Chuang.pdf
+- Byung-Chul Han. "La emergencia viral y el mundo de mañana".  Sopa de Wuhan. ASPO (Aislamiento Social Preventivo y Obligatorio). Edición: Pablo Amadeo. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/Sopa%20de%20Wuhan%20ASPO.pdf.pdf.pdf.pdf
 - Elias Jabbour. "A China (muito) além da “Sopa de Wuhan”. Observatório da Economia Contemporânea. Le Monde Diplomatique Brasil. 17 de Abril de 2020. Link: https://diplomatique.org.br/a-china-muito-alem-da-sopa-de-wuhan/
 - David harvey. "Política anticapitalista em tempos de COVID-19 in DAVIS, Mike, et al: Coronavírus e a luta de classes. Terra sem Amos: Brasil, 2020. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/coronav%C3%ADrus-e-a-luta-de-classes-tsa.pdf.pdf.pdf
 
