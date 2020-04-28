@@ -11,6 +11,8 @@ Sopa de Wuhan. 2020 Es una compilación de pensamiento contemporáneo en torno a
 Toda atenção básica tá aprendendo os procedimentos de entubacao e questões médicas mais de emergência, mas não vai ter respirador pra o tanto de médico qualificado pra entubar pacientes. Como a China tem o monopólio da produção industrial e deixou geral refém e sem ter muito o que fazer. Um bom texto sobre esse assunto. Just in time. Ninguém tem estoque
 https://fivethirtyeight.com/features/how-covid-19-is-wreaking-havoc-on-our-ability-to-make-things-including-vaccines/amp/?__twitter_impression=true
 
+Repositório de milhares de artigos médicos (em sua maioria em inglês) sobre diversos temas da pandemia - além de artigos da área de saúde tem muita coisa sobre economia, políticas públicas, saúde mental, etc). "A plataforma PubCovid-19 apresenta os artigos publicados sobre COVID-19, indexados nas plataformas Pubmed e EMBASE. A pesquisa é efetuada diariamente. Os artigos são classificados por área temática a partir da leitura do título e abstract. Em cada tema os artigos são apresentados por data de inexação, estando primeiro os mais recentes." Link: http://pubcovid19.pt/temas.php
+
 ### Referências Brutas (pouca descrição e/ou só o link)
 
 https://www.counterpunch.org/2020/03/25/covid-19-and-the-death-of-connectivity/ ou http://www.sinpermiso.info/textos/codvid-19-y-la-muerte-de-la-conectividad (do Walden Bello)
