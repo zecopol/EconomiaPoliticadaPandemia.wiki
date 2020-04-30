@@ -5,6 +5,8 @@
 
 **Quarentena: reflexões sobre a pandemia** - Analisar a conjuntura e projetar os efeitos desta crise mundial nos campos da política, da economia, da sociologia, do direito e da filosofia. Organizadores Anjuli Tostes e Hugo Melo Filho. Boaventura de Sousa Santos, Ciro Gomes, Eduardo Moreira, Flávio Dino, Hugo Cavalcanti Melo Filho, Jeffrey D. Sachs, Joseph E. Stiglitz, Ladislau Dowbor, Luiz Gonzaga Belluzzo, Marcio Pochmann, Michael Löwy, Noam Chomsky, Ricardo Antunes, Slavoj Žižek, Vladimir Safatle entre outros. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/ebook_quarentena_1ed_2020.pdf
 
+**Big Farms Make Big Flu**  - conforme colocado pelo Coletivo Chuang em Contágio social: Coronavírus e a luta de classes microbiológica na China (2020), "o único comunismo que merece esse nome é aquele que inclui o potencial de um naturalismo totalmente politizado". Neste sentido, este livro (também citado no artigo do coletivo) pode ser útil na compreensão do papel do modo de produção capitalista na geração de agentes patogênicos virulentos, apontando a conexão entre o agronegócio e epidemias como SARS e Ebola. Pra quem quiser fazer uma análise ecológica pode ser legal
+
 ### Referências Brutas (pouca descrição e/ou só o link)
 
 ## Artigos Acadêmicos
