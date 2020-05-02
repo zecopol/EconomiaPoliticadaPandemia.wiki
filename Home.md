@@ -13,7 +13,7 @@ Esta wiki servirá de apoio para as referências e eventuais debates sobre os en
 - Coletivo Chuang. "Contágio social: Coronavírus e a luta de classes microbiológica na China". São Paulo: Veneta, 2020. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/Contagio-Social-Coletivo-Chuang.pdf
 - Byung-Chul Han. "La emergencia viral y el mundo de mañana".  Sopa de Wuhan. ASPO (Aislamiento Social Preventivo y Obligatorio). Edición: Pablo Amadeo. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/Sopa%20de%20Wuhan%20ASPO.pdf.pdf.pdf.pdf
 - Elias Jabbour. "A China (muito) além da “Sopa de Wuhan”. Observatório da Economia Contemporânea. Le Monde Diplomatique Brasil. 17 de Abril de 2020. Link: https://diplomatique.org.br/a-china-muito-alem-da-sopa-de-wuhan/
-- Valdimir Safatle "BEM-VINDO AO ESTADO SUICIDÁRIO". in _"Quarentena: reflexões sobre a pandemia e depois"_ . Anjuli Tostes, Hugo Melo Filho. 2020. Projeto Editorial Praxis. Link:
+- Valdimir Safatle "BEM-VINDO AO ESTADO SUICIDÁRIO". in _"Quarentena: reflexões sobre a pandemia e depois"_ . Anjuli Tostes, Hugo Melo Filho. 2020. Projeto Editorial Praxis. Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/ebook_quarentena_1ed_2020.pdf
 
 
 2º) Fazer o exercício de reflexão proposto pelo Bruno Latour através do seguinte texto (registre suas respostas, de preferência):
