@@ -18,7 +18,8 @@ Sumario / Contenidos:
 * Rodolfo García Zamora, Miguel Moctezuma-Longoria, y Oscar Pérez Veyna - _LOS MIGRANTES MEXICANOS EN E.E.U.U. FRENTE AL COVID 19 Y EL NUEVO PROYECTO DE NACIÓN EN MÉXICO_ 
 * Gabriela Roffinelli - _TIEMPOS DE PANDEMIA Y DE CRISIS DE LA CIVILIZACIÓN CAPITALISTA_
 * Patty Fidelis de Almeida e Lígia Giovanella - _POLÍTICAS DE SALUD PÚBLICA O LA SALUD PÚBLICA EN NUESTRA AMÉRICA_ 
-* Armando Negrete - _LA FINANCIARIZACIÓN DEL COVID19_
+* Armando Negrete - _LA FINANCIARIZACIÓN DEL COVID19_.
+
 Link: https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/Nuestra%20America%20XXI%20-%20Grupo%20de%20Trabajo%20Clacso.pdf
 
 ### Referências Brutas (pouca descrição e/ou só o link)
