@@ -7,7 +7,8 @@
 
 **Big Farms Make Big Flu**  - conforme colocado pelo Coletivo Chuang em Contágio social: Coronavírus e a luta de classes microbiológica na China (2020), "o único comunismo que merece esse nome é aquele que inclui o potencial de um naturalismo totalmente politizado". Neste sentido, este livro (também citado no artigo do coletivo) pode ser útil na compreensão do papel do modo de produção capitalista na geração de agentes patogênicos virulentos, apontando a conexão entre o agronegócio e epidemias como SARS e Ebola. Pra quem quiser fazer uma análise ecológica pode ser legal. https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/Rob%20Wallace%20-%20Big%20Farms%20Make%20Big%20Flu_%20Dispatches%20on%20Influenza%2C%20Agribusiness%2C%20and%20the%20Nature%20of%20Science-Monthly%20Review%20Press%20(2016).pdf
 
-**Nuestra America XXI. nº43 mayo 2020** - Um Boletim no qual se trata brevemente de temas diversos. Sumario / Contenidos:
+**Nuestra America XXI. nº43 mayo 2020** - Um Boletim no qual se trata brevemente de temas diversos. 
+Sumario / Contenidos:
 John Smith - _¿POR QUÉ EL CORONAVIRUS PODRÍA PROVOCAR UNA SUPERNOVA CAPITALISTA?_
 James Martín Cypher - _LOS ESTADOS UNIDOS ENVIADOS A LA LONA_ 
 Arturo Guillén - _LA CRISIS ECONÓMICA GLOBAL DEL “CORONAVIRUS” Y AMÉRICA LATINA_
