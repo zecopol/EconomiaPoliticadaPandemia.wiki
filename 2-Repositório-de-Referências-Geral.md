@@ -9,16 +9,16 @@
 
 **Nuestra America XXI. nº43 mayo 2020** - Um Boletim no qual se trata brevemente de temas diversos. 
 Sumario / Contenidos:
-John Smith - _¿POR QUÉ EL CORONAVIRUS PODRÍA PROVOCAR UNA SUPERNOVA CAPITALISTA?_
-James Martín Cypher - _LOS ESTADOS UNIDOS ENVIADOS A LA LONA_ 
-Arturo Guillén - _LA CRISIS ECONÓMICA GLOBAL DEL “CORONAVIRUS” Y AMÉRICA LATINA_
-Daniel Campione - _ARGENTINA EN LOS DÍAS DEL CORONAVIRUS_
-Marcelo Diaz-Carcanholo - _O CORONAVIRUS E A CRISIS ECONOMIA NO BRASIL_  
-José Luis Rodríguez - _LA COLABORACION MÉDICA DE CUBA EN TIEMPOS DE LA COVID-19_
-Rodolfo García Zamora, Miguel Moctezuma-Longoria, y Oscar Pérez Veyna - _LOS MIGRANTES MEXICANOS EN E.E.U.U. FRENTE AL COVID 19 Y EL NUEVO PROYECTO DE NACIÓN EN MÉXICO_ 
-Gabriela Roffinelli - _TIEMPOS DE PANDEMIA Y DE CRISIS DE LA CIVILIZACIÓN CAPITALISTA_
-Patty Fidelis de Almeida e Lígia Giovanella - _POLÍTICAS DE SALUD PÚBLICA O LA SALUD PÚBLICA EN NUESTRA AMÉRICA_ 
-Armando Negrete - _LA FINANCIARIZACIÓN DEL COVID19_
+* John Smith - _¿POR QUÉ EL CORONAVIRUS PODRÍA PROVOCAR UNA SUPERNOVA CAPITALISTA?_
+* James Martín Cypher - _LOS ESTADOS UNIDOS ENVIADOS A LA LONA_ 
+* Arturo Guillén - _LA CRISIS ECONÓMICA GLOBAL DEL “CORONAVIRUS” Y AMÉRICA LATINA_
+* Daniel Campione - _ARGENTINA EN LOS DÍAS DEL CORONAVIRUS_
+* Marcelo Diaz-Carcanholo - _O CORONAVIRUS E A CRISIS ECONOMIA NO BRASIL_  
+* José Luis Rodríguez - _LA COLABORACION MÉDICA DE CUBA EN TIEMPOS DE LA COVID-19_
+* Rodolfo García Zamora, Miguel Moctezuma-Longoria, y Oscar Pérez Veyna - _LOS MIGRANTES MEXICANOS EN E.E.U.U. FRENTE AL COVID 19 Y EL NUEVO PROYECTO DE NACIÓN EN MÉXICO_ 
+* Gabriela Roffinelli - _TIEMPOS DE PANDEMIA Y DE CRISIS DE LA CIVILIZACIÓN CAPITALISTA_
+* Patty Fidelis de Almeida e Lígia Giovanella - _POLÍTICAS DE SALUD PÚBLICA O LA SALUD PÚBLICA EN NUESTRA AMÉRICA_ 
+* Armando Negrete - _LA FINANCIARIZACIÓN DEL COVID19_
 
 ### Referências Brutas (pouca descrição e/ou só o link)
 
