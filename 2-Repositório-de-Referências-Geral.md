@@ -7,6 +7,18 @@
 
 **Big Farms Make Big Flu**  - conforme colocado pelo Coletivo Chuang em Contágio social: Coronavírus e a luta de classes microbiológica na China (2020), "o único comunismo que merece esse nome é aquele que inclui o potencial de um naturalismo totalmente politizado". Neste sentido, este livro (também citado no artigo do coletivo) pode ser útil na compreensão do papel do modo de produção capitalista na geração de agentes patogênicos virulentos, apontando a conexão entre o agronegócio e epidemias como SARS e Ebola. Pra quem quiser fazer uma análise ecológica pode ser legal. https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/Rob%20Wallace%20-%20Big%20Farms%20Make%20Big%20Flu_%20Dispatches%20on%20Influenza%2C%20Agribusiness%2C%20and%20the%20Nature%20of%20Science-Monthly%20Review%20Press%20(2016).pdf
 
+**Nuestra America XXI. nº43 mayo 2020** - Um Boletim no qual se trata brevemente de temas diversos. Sumario / Contenidos:
+John Smith - _¿POR QUÉ EL CORONAVIRUS PODRÍA PROVOCAR UNA SUPERNOVA CAPITALISTA?_
+James Martín Cypher - _LOS ESTADOS UNIDOS ENVIADOS A LA LONA_ 
+Arturo Guillén - _LA CRISIS ECONÓMICA GLOBAL DEL “CORONAVIRUS” Y AMÉRICA LATINA_
+Daniel Campione - _ARGENTINA EN LOS DÍAS DEL CORONAVIRUS_
+Marcelo Diaz-Carcanholo - _O CORONAVIRUS E A CRISIS ECONOMIA NO BRASIL_  
+José Luis Rodríguez - _LA COLABORACION MÉDICA DE CUBA EN TIEMPOS DE LA COVID-19_
+Rodolfo García Zamora, Miguel Moctezuma-Longoria, y Oscar Pérez Veyna - _LOS MIGRANTES MEXICANOS EN E.E.U.U. FRENTE AL COVID 19 Y EL NUEVO PROYECTO DE NACIÓN EN MÉXICO_ 
+Gabriela Roffinelli - _TIEMPOS DE PANDEMIA Y DE CRISIS DE LA CIVILIZACIÓN CAPITALISTA_
+Patty Fidelis de Almeida e Lígia Giovanella - _POLÍTICAS DE SALUD PÚBLICA O LA SALUD PÚBLICA EN NUESTRA AMÉRICA_ 
+Armando Negrete - _LA FINANCIARIZACIÓN DEL COVID19_
+
 ### Referências Brutas (pouca descrição e/ou só o link)
 
 ## Artigos Acadêmicos
