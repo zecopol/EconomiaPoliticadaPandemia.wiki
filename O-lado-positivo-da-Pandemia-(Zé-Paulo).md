@@ -35,5 +35,36 @@ Sem práxis não há mudança. O SUS sai fortalecido, sim, mas pode ser que apen
 Considerar que a crise será enorme, mas colocar uma agenda positiva.. fim
 
 ***
-Referências
+## Referências
+HOBSBAWM, Eric. (1995) A era dos extremos: o breve século XX: 1914-1991. São Paulo: Cia das Letras.
+LENIN, W. I. O imperialismo, fase superior do capitalismo (ensaio popular). in Obras Escolhidas, Tomo I. São Paulo, Alfa-Omega, 1979. 
+PRADO, Eleutério. A desmedida do valor. Capítulo “Valor desmedido e desregramento do mundo” p. 95-116.
+SILVEIRA, Sergio Amadeu. Entre Software e Genes: A resistência ao paradigma do conhecimento patenteado. Link disponível em: http://liinc.revista.ibict.br/index.php/liinc/article/view/753
+Textos complementares: 
+CARLOTTO, Maria Caramez & GUEDES PINTO, José Paulo. A divisão internacional do trabalho no século XXI: um estudo sobre o peso da propriedade intelectual na relação EUA - América Latina. Carta Internacional (USP), v. 10, p. 94, 2015.
+SAGAN, Carl. O mundo assombrado pelos demônios: a ciência vista como uma vela no escuro. Editora Companhia das Letras, 2006. 
+
+KOSIK, Karel. Dialética do concreto. Rio de Janeiro: Paz e Terra, 1965.
+
+LENIN, V.I. (2005). Imperialismo: Fase Superior do Capitalismo. SP: Centauro.
+
+MARX, Karl. O capital: Crítica da economia política. Livro primeiro: O processo de produção do capital. Tomo 1. Tradução de Regis Barbosa e Flávio R. Kothe. Editora Nova Cultural Ltda, 1996a.
+
+MARX, Karl. O capital: Crítica da economia política. Livro primeiro: O processo de produção do capital. Tomo 2. Tradução de Regis Barbosa e Flávio R. Kothe. Editora Nova Cultural Ltda, 1996b.
+
+MARX, Karl. O capital: Crítica da economia política.  Livro Terceiro: O Processo Global da Produção Capitalista. Tomo 1. Tradução de Regis Barbosa e Flávio R. Kothe. Editora Nova Cultural Ltda, 1986.
+
+MARX, K. (1982). Contribuição para a critica da economia política. São Paulo, Abril Cultural (Os Economistas).
+
+MARX, Karl. Grundrisse: manuscritos econômicos de 1857-1858: esboços da crítica da econômia política. Tradução de Mario Duayer, Nélio Schneider; Colaboração de Alice Helga Werner, Rudiger Hoffman. São Paulo, SP: Boitempo, c2011. 788 p.
+
+MÜLLER, M. L. (1982) Exposição e Método Dialético em “O Capital”. Boletim Seaf, nº 2.
+ANDERSON, KEVIN B. (2019). Marx nas margens: nacionalismo, etnia e sociedades não ocidentais. São Paulo: Boitempo.
+
+DUSSEL, Enrique. Introducción a una filosofía de la liberación latinoamericana. México: Cerezo Editores, 2011. 
+
+FAUSTO, Ruy. Dialética marxista, dialética hegueliana: a produção capitalista como circulação simples. Rio de Janeiro: Paz e Terra. 1997
+
+FAUSTO, Ruy. Marx: Lògica e Política. Tomo III. São Paulo: Editora 34. 2002
+
 
