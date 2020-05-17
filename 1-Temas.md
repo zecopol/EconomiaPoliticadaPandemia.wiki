@@ -9,6 +9,13 @@ Resumo:
 
 Resumo:
 
+Tema: grandes empresas da informalidade e o capitalismo em meio a pandemia (Geovana)
+Resumo: o texto buscará analisar como os trabalhadores informais têm suas vidas colocadas em risco para que o capitalismo não pare em meio a pandemia. A ideia está voltada a compreensão de como esses trabalhadores, de empresas como o Ifood, seguem como "empreendedores de si" assumindo os riscos de uma profissão sem direitos.
+
+Tema: COVID-19 e trabalho reprodutivo (Thamires)
+Resumo: Entender como a pandemia tem impactado as mulheres trabalhadoras, tanto aquelas que estão fazendo homeoffice, muitas vezes em situação de superexploração, de violência doméstica e ainda tendo que cuidar dos filhos e da casa, tendo em vista que as crianças não estão indo pra escola; quanto as que precisam ir trabalhar, com ênfase no fato de que mulheres são maioria nas áreas sociais e de saúde, e ainda realizar o trabalho reprodutivo. Pensar também a situação das domésticas, mulheres que trabalham pra mulheres de classe alta e precisam se colocar em situação de risco. Enfim, a ideia é analisar os dados referente a essas questões, pensando através do feminismo marxista e de autoras como Angela Davis, Nancy Fraser, Silvia Federici, Maria Mies e, claro, do próprio Marx.
+
+
 ## Sugestões de Temas
 - Subjetividades e Objetividades novas na pandemia
 - Ultra-exploração do trabalho / homeoffice online e suas subjetividades 
