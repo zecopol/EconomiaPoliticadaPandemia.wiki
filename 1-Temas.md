@@ -25,6 +25,12 @@ Resumo: Apresentar como os povos originários são exterminados desde o início 
 Resumo: Entender como a pandemia tem impactado as mulheres trabalhadoras, tanto aquelas que estão fazendo homeoffice, muitas vezes em situação de superexploração, de violência doméstica e ainda tendo que cuidar dos filhos e da casa, tendo em vista que as crianças não estão indo pra escola; quanto as que precisam ir trabalhar, com ênfase no fato de que mulheres são maioria nas áreas sociais e de saúde, e ainda realizar o trabalho de reprodução social. Pensar também a situação das domésticas, mulheres que trabalham pra mulheres de classe alta e precisam se colocar em situação de risco. Enfim, a ideia é analisar os dados referente a essas questões, pensando através do feminismo marxista e de autoras como Angela Davis, Nancy Fraser, Silvia Federici, Maria Mies e, claro, do próprio Marx.
 
 
+* Tema: Ciência em evidência, educação sob ataque. Avanço da pandemia não faz MEC recuar no desmonte. (Guilherme Ginjo)
+
+
+Resumo: A cruzada do MEC contra as universidades federais e o Ensino Superior começou no primeiro dia da gestão Bolsonaro. No entanto, era em torno desse tema que se percebia uma maior resistência organizada, como ficou demonstrada na maior manifestação popular enfrentada pelo governo federal, em maio de 2019. Se o avanço da pandemia desmobilizou essa resistência, por conta das medidas de isolamento social, o MEC segue encaminhando medidas de alto impacto na operação das universidades. Esse ataque se dá mesmo com a importância da ciência sendo colocada em evidência no debate público, o que não é necessariamente um ponto a favor na unidade da defesa do ensino público.
+
+
 ## Sugestões de Temas
 - Subjetividades e Objetividades novas na pandemia
 - Ultra-exploração do trabalho / homeoffice online e suas subjetividades 
