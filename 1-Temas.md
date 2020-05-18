@@ -19,7 +19,7 @@ Resumo: o texto buscará analisar como os trabalhadores informais têm suas vida
 
 Resumo: Apresentar como os povos originários são exterminados desde o início da colonização portuguesa no Brasil e qual o número atual de indígenas mortos pelo COVID-19. O Estado não categoriza o número de mortos. Organizações da sociedade civil apresentam esses números, por povo indígena. Demonstrar que ainda hoje, práticas arcaicas de dominação capitalista vigoram no Brasil, através, por exemplo, da tentativa de aprovação da MP910 – MP da grilagem de terras públicas, em meio a pandemia. Foco: novas possibilidades para o uso do solo (agricultura?).
 
-* Tema: COVID-19 e trabalho de reprodução social (Thamires)
+* Tema: Covid-19 e trabalho de reprodução social (Thamires)
 
 
 Resumo: Entender como a pandemia tem impactado as mulheres trabalhadoras, tanto aquelas que estão fazendo homeoffice, muitas vezes em situação de superexploração, de violência doméstica e ainda tendo que cuidar dos filhos e da casa, tendo em vista que as crianças não estão indo pra escola; quanto as que precisam ir trabalhar, com ênfase no fato de que mulheres são maioria nas áreas sociais e de saúde, e ainda realizar o trabalho de reprodução social. Pensar também a situação das domésticas, mulheres que trabalham pra mulheres de classe alta e precisam se colocar em situação de risco. Enfim, a ideia é analisar os dados referente a essas questões, pensando através do feminismo marxista e de autoras como Angela Davis, Nancy Fraser, Silvia Federici, Maria Mies e, claro, do próprio Marx.
