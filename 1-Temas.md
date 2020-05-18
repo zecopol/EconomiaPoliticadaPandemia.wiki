@@ -14,6 +14,11 @@ Resumo:
 
 Resumo: o texto buscará analisar como os trabalhadores informais têm suas vidas colocadas em risco para que o capitalismo não pare em meio a pandemia. A ideia está voltada a compreensão de como esses trabalhadores, de empresas como o Ifood, seguem como "empreendedores de si" assumindo os riscos de uma profissão sem direitos.
 
+* TEMA: Colônia vírus – povos originários e a quarentena de 520 anos (Mariana do Amaral Campos)
+
+
+Resumo: Apresentar como os povos originários são exterminados desde o início da colonização portuguesa no Brasil e qual o número atual de indígenas mortos pelo COVID-19. O Estado não categoriza o número de mortos. Organizações da sociedade civil apresentam esses números, por povo indígena. Demonstrar que ainda hoje, práticas arcaicas de dominação capitalista vigoram no Brasil, através, por exemplo, da tentativa de aprovação da MP910 – MP da grilagem de terras públicas, em meio a pandemia. Foco: novas possibilidades para o uso do solo (agricultura?).
+
 * Tema: COVID-19 e trabalho de reprodução social (Thamires)
 
 
