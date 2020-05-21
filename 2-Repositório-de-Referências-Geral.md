@@ -98,7 +98,9 @@ In this moment of crisis, macho leaders are a weakness not a strength
 https://www.theguardian.com/commentisfree/2020/apr/13/leaders-trump-bolsonaro-coroanvirus-toxic-masculinity?CMP=Share_iOSApp_Other
 
 
-## Notícias
+The Job of Critical Thinking Now, Joan Wallach Scott
+https://publicseminar.org/essays/the-job-of-critical-thinking-now
+
 
 ## Etc (vídeos, podcasts, filmes, canais, etc)
 
