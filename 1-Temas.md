@@ -31,6 +31,11 @@ Resumo: Entender como a pandemia tem impactado as mulheres trabalhadoras, tanto 
 Resumo: A cruzada do MEC contra as universidades federais e o Ensino Superior começou no primeiro dia da gestão Bolsonaro. No entanto, era em torno desse tema que se percebia uma maior resistência organizada, como ficou demonstrada na maior manifestação popular enfrentada pelo governo federal, em maio de 2019. Se o avanço da pandemia desmobilizou essa resistência, por conta das medidas de isolamento social, o MEC segue encaminhando medidas de alto impacto na operação das universidades. Esse ataque se dá mesmo com a importância da ciência sendo colocada em evidência no debate público, o que não é necessariamente um ponto a favor na unidade da defesa do ensino público.
 
 
+* Tema: Pandemia e prisões (Marcela Diorio)
+
+Resumo: A crise no sistema prisional - que hoje se evidencia pelo potencial de contágio da covid-19 no ambiente carcerário - é, em realidade, um projeto do Estado neoliberal há tempos em curso, orientado pela tríplice raça, pobreza e punição. O ensaio se propõe a discutir como a pandemia oportuniza e desafia a retomada dos debates sobre abolicionismo, reforma dos sistemas de justiça e meios alternativos de solução de conflito. Ainda, demonstrará que, no Brasil, o impacto da pandemia tem alavancado políticas judiciárias temporárias de desencarceramento e mobilizado atores da Justiça e da sociedade civil, cujas demandas vêm obtendo respaldo dos tribunais superiores. Por fim, abordará a importância de a esquerda, impulsionada por essa mobilização, se desapegar da agenda do populismo penal e deslocar o debate do campo do ativismo judicial para a arena política, assumindo corajosamente um projeto que barre o uso sistemático e político da prisão como gestão da miséria.
+
+
 ## Sugestões de Temas
 - Subjetividades e Objetividades novas na pandemia
 - Ultra-exploração do trabalho / homeoffice online e suas subjetividades 
@@ -39,3 +44,4 @@ Resumo: A cruzada do MEC contra as universidades federais e o Ensino Superior co
 - Futuro: pandemia como um laboratório do "novo normal"? (autoritarismos; nova correlação de forças com movimentos sociais; retirada de direitos, etc)
 - Finanças pós pandemia (desinflado)
 - Re imaginar a economia
+- Big data pós pandemia
