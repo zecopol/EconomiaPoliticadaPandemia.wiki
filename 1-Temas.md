@@ -2,17 +2,18 @@
 - O lado positivo da pandemia. (José Paulo Guedes Pinto)
 
 Resumo: Comparação da pandemia com a 2ª Guerra Mundial e destaques pros lados positivos durante e após a pandemia pro futuro da humanidade. Foco para a importância da práxis e do discurso. 
-- Subordinação do trabalho ao capital (Lucas Mathias, talvez invada um pouco a questão da subjetividade no home office)
 
-Resumo:
+- ideologia e Subordinação do trabalho ao capital (Lucas Mathias)
+Resumo: um breve resgate dos momentos em que as ideias da burguesia se puseram explicitamente contrárias ao bem-estar do trabalhador para mostrar como, no presente, vivemos mais uma dessas situações: a _ideologia_ aparece explicitamente contrária aos interesses do povo trabalhador, as contradições ficam mais visíveis, fazendo valer novamente o bom e velho diagnostico de Marx, segundo o qual “tudo o que é sólido se desmancha no ar”
+
 - Diferenças populacionais globais: maneiras com que a desigualdade posta se acentua -> 1.(População carcerária - Letícia); 2.(Reprodução social - ); 3. (etc...)
 
 Resumo:
 
 * Tema: grandes empresas da informalidade e o capitalismo em meio a pandemia (Geovana)
 
-
 Resumo: o texto buscará analisar como os trabalhadores informais têm suas vidas colocadas em risco para que o capitalismo não pare em meio a pandemia. A ideia está voltada a compreensão de como esses trabalhadores, de empresas como o Ifood, seguem como "empreendedores de si" assumindo os riscos de uma profissão sem direitos.
+
 
 * Tema: Colônia vírus – povos originários e a quarentena de 520 anos (Mariana do Amaral Campos)
 
