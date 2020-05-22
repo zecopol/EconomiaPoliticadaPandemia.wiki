@@ -3,7 +3,7 @@
 
 Resumo: Comparação da pandemia com a 2ª Guerra Mundial e destaques pros lados positivos durante e após a pandemia pro futuro da humanidade. Foco para a importância da práxis e do discurso. 
 
-- ideologia e Subordinação do trabalho ao capital (Lucas Mathias)
+- ideologia e Subordinação do trabalho ao capital - análise do discurso burguês (Lucas Mathias)
 
 Resumo: um breve resgate dos momentos em que as ideias da burguesia se puseram explicitamente contrárias ao bem-estar do trabalhador para mostrar como, no presente, vivemos mais uma dessas situações: a _ideologia_ aparece explicitamente contrária aos interesses do povo trabalhador. As contradições ficam mais visíveis, fazendo valer novamente o bom e velho diagnostico de Marx, segundo o qual “tudo o que é sólido se desmancha no ar”
 
