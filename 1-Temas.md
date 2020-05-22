@@ -5,7 +5,7 @@ Resumo: Comparação da pandemia com a 2ª Guerra Mundial e destaques pros lados
 
 - ideologia e Subordinação do trabalho ao capital (Lucas Mathias)
 
-Resumo: um breve resgate dos momentos em que as ideias da burguesia se puseram explicitamente contrárias ao bem-estar do trabalhador para mostrar como, no presente, vivemos mais uma dessas situações: a _ideologia_ aparece explicitamente contrária aos interesses do povo trabalhador, as contradições ficam mais visíveis, fazendo valer novamente o bom e velho diagnostico de Marx, segundo o qual “tudo o que é sólido se desmancha no ar”
+Resumo: um breve resgate dos momentos em que as ideias da burguesia se puseram explicitamente contrárias ao bem-estar do trabalhador para mostrar como, no presente, vivemos mais uma dessas situações: a _ideologia_ aparece explicitamente contrária aos interesses do povo trabalhador. As contradições ficam mais visíveis, fazendo valer novamente o bom e velho diagnostico de Marx, segundo o qual “tudo o que é sólido se desmancha no ar”
 
 - Diferenças populacionais globais: maneiras com que a desigualdade posta se acentua -> 1.(População carcerária - Letícia); 2.(Reprodução social - ); 3. (etc...)
 
