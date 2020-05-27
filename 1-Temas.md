@@ -7,9 +7,9 @@ Resumo: Comparação da pandemia com a 2ª Guerra Mundial e destaques pros lados
 
 Resumo: um breve resgate dos momentos em que as ideias da burguesia se puseram explicitamente contrárias ao bem-estar do trabalhador para mostrar como, no presente, vivemos mais uma dessas situações: a _ideologia_ aparece explicitamente contrária aos interesses do povo trabalhador. As contradições ficam mais visíveis, fazendo valer novamente o bom e velho diagnostico de Marx, segundo o qual “tudo o que é sólido se desmancha no ar”
 
-- Diferenças populacionais globais: maneiras com que a desigualdade posta se acentua -> 1.(População carcerária - Letícia); 2.(Reprodução social - ); 3. (etc...)
+* Tema: "Pandemia, Prisões e Punitivismo: transbordamentos no imaginário popular em situação de crise" (Letícia)
 
-Resumo:
+Resumo: Existem análises que enxergam o tema da segurança como secundário em um momento de crise pandêmica. Há um equívoco em desconsiderar esta problemática como um fator central para que seja possível minimamente se ter um pé na realidade atual, e é exatamente em momentos de crise que devemos olhar isso mais de perto -  aqui, as contradições são colocadas a céu aberto. O punitivismo é um dos combustíveis centrais para o controle da classe trabalhadora, e a população carcerária vem servindo como bode expiatório para que esta dinâmica permaneça como um tabu. No funcionamento do sistema carcerário brasileiro a crise e a necessidade de reformas são o status quo eterno, sem previsões de resolução – de fato, não há. Por isso, aqui é proposto um ensaio que organiza sistematicamente o percurso de gerenciamento do crime e seus transbordamentos no imaginário da classe trabalhadora brasileira e com efeitos na vida material atual, a partir da perspectiva do abolicionismo penal, afim de evidenciar como o cenário de crise atual de fato traz novos desafios, mas ao mesmo tempo é trabalho contínuo e familiar ao controle de corpos do Estado burguês em consonância ao poder capitalista.
 
 * Tema: grandes empresas da informalidade e o capitalismo em meio a pandemia (Geovana)
 
