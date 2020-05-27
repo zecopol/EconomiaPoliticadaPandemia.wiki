@@ -37,6 +37,9 @@ Resumo: A cruzada do MEC contra as universidades federais e o Ensino Superior co
 
 Resumo: A crise no sistema prisional - que hoje se evidencia pelo potencial de contágio da covid-19 no ambiente carcerário - é, em realidade, um projeto do Estado neoliberal há tempos em curso, orientado pela tríplice raça, pobreza e punição. O ensaio se propõe a discutir como a pandemia oportuniza e desafia a retomada dos debates sobre abolicionismo, reforma dos sistemas de justiça e meios alternativos de solução de conflito. Ainda, demonstrará que, no Brasil, o impacto da pandemia tem alavancado políticas judiciárias temporárias de desencarceramento e mobilizado atores da Justiça e da sociedade civil, cujas demandas vêm obtendo respaldo dos tribunais superiores. Por fim, abordará a importância de a esquerda, impulsionada por essa mobilização, se desapegar da agenda do populismo penal e deslocar o debate do campo do ativismo judicial para a arena política, assumindo corajosamente um projeto que barre o uso sistemático e político da prisão como gestão da miséria.
 
+* Tema: O Covid-19 e (a crise do) Mercado de Energia (Felipe Regis)
+Resumo:
+
 
 ## Sugestões de Temas
 - Subjetividades e Objetividades novas na pandemia
