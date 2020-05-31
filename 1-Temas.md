@@ -40,6 +40,10 @@ Resumo: A crise no sistema prisional - que hoje se evidencia pelo potencial de c
 * Tema: O Covid-19 e (a crise do) Mercado de Energia (Felipe Regis)
 Resumo:
 
+* Tema: A tendência de alargamento do exército industrial de reserva frente a crise (Kelly)
+
+Resumo: Analisar como a produção contínua de uma massa de trabalhadores desocupados é uma característica necessária do capitalismo competitivo. A tendência de repulsão da força de trabalho é inerente à acumulação capitalista e em momentos de crise se acentua: o aumento do desemprego funciona como um regulador para baratear os salários a fim de corresponder às necessidades do capitalista (restabelecimento da sua taxa de lucro), isto é, o processo de desvalorização e superexploração da força de trabalho está conectado ao processo de valorização do capital. 
+
 
 ## Sugestões de Temas
 - Subjetividades e Objetividades novas na pandemia
