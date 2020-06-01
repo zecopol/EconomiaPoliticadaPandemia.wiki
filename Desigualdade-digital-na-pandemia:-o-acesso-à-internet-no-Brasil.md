@@ -1,0 +1,3 @@
+  A pandemia de coronavírus impôs uma realidade em que o acesso digital é essencial. A organização da vida no isolamento social, mostra que é preciso estar conectado à internet por diversos motivos: ensino remoto, teletrabalho, entretenimento acessando vídeos e lives ou mesmo para conseguir o auxílio emergencial disponibilizado através dos aplicativos dos bancos. 
+ A pesquisa TIC Domicílios realizada pelo Comitê Gestor da Internet no Brasil (CGI.br) indica que 43 milhões de brasileiros não tem acesso à internet e a maioria das pessoas das classes sociais mais pobres, só tem acesso a rede através dos pacotes de dados. 
+ O presente ensaio abordará como o acesso à internet, imprescindível neste momento de pandemia é marcado pela desigualdade de classe no Brasil. 
