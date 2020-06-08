@@ -97,9 +97,11 @@ https://www.theguardian.com/business/2020/apr/08/the-2008-financial-crisis-will-
 In this moment of crisis, macho leaders are a weakness not a strength
 https://www.theguardian.com/commentisfree/2020/apr/13/leaders-trump-bolsonaro-coroanvirus-toxic-masculinity?CMP=Share_iOSApp_Other
 
-
 The Job of Critical Thinking Now, Joan Wallach Scott
 https://publicseminar.org/essays/the-job-of-critical-thinking-now
+
+História e historiografia das crises, Grespan
+http://www.revistas.usp.br/revhistoria/article/view/152676/161098
 
 
 ## Etc (vídeos, podcasts, filmes, canais, etc)
