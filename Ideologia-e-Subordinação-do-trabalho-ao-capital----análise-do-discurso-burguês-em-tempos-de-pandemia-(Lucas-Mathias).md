@@ -8,7 +8,7 @@
 
   Sendo assim, seríamos todos vítimas da ideologia, pois ela controla e limita nossos pensamentos, nossa subjetividade, impõe o que é possível ou desejável e, com isso, controla e limita também o horizonte de ação política, tolhendo nossa capacidade de sonhar. A ideologia submete às suas vontades o Estado e a sociedade. Exemplos diversos podem ser dados e, mesmo nos mais antigos, o seu conteúdo ideológico continua atual. Tendo isto em vista, o objetivo do presente ensaio é fazer uma exposição e uma reflexão acerca do discurso ideológico, fazendo um breve panorama histórico para então focar no que observa em tempos de pandemia no Brasil.
 
-II
+**II**
 
   Na Inglaterra de meados do século XIX, segundo Marx (2017), era comum o prolongamento da jornada de trabalho para além dos “limites do dia natural”. Devido à sede da classe capitalista por trabalho vivo (haja vista o fato de que a força de trabalho é a única criadora de valor), era adotado um sistema de revezamento de maneira tal que o processo de produção fosse mantido durante as 24 horas do dia, no qual mesmo crianças eram empregadas em jornadas que duravam em torno de 20 horas. Os exemplos de exploração dos trabalhadores são brutais <a href="#note1" id="note1ref"><sup>1</sup></a>, mas a classe capitalista silencia sobre seus abusos, e trata qualquer discussão a respeito da regulamentação do trabalho com a mesma canalhice com que trata hoje: alega que o aumento dos custos tornaria a produção impossível. Hoje, o mesmo discurso persiste, agora com o aval daqueles que caíram no conto de que “também é difícil ser patrão”. 
 
@@ -24,6 +24,15 @@ II
 
   A situação de “paz social”, com o silenciamento da luta de classes proporcionado pelos militares, foi aproveitada pelas empresas para elevar a intensidade do trabalho: observa-se um expressivo aumento na porcentagem dos que trabalham mais de 49 horas por semana<a href="#note4" id="note4ref"><sup>4</sup></a>, e uma elevação da produtividade física do trabalho, o que reflete uma maior taxa de mais-valor, que é, conforme Marx (2017, p.294), “a **expressão exata do grau de exploração** da força de trabalho pelo capital ou do trabalhador pelo capitalista”. O preço a se pagar por este aumento de produtividade foi a queda no padrão de vida, um dos indícios disso foi o assombroso aumento da mortalidade infantil verificado a partir de 1967, observável nos Anuários Estatísticos do Brasil, do  IBGE<a href="#note5" id="note5ref"><sup>5</sup></a>.
 
+Em oposição à brutalidade que a narrativa burguesa chama de “milagre”, vivemos nesta pandemia uma situação que lhe é negativa. No dia de hoje, 20 de junho, já se somam 49.090 mortos (embora estime-se que sejam muito mais, já que nos faltam meios para testar a infecção pelo novo coronavírus). Mas o problema para a classe que vive do luxo não são estes mortos, não são as 49.090 pessoas que não recebem narrativa e nem luto, pessoas que são reduzidas a mera estatística. O problema é que isto está travando as engrenagens da máquina de moer carne que é o modo de produção capitalista, pois o afastamento das pessoas de seus trabalhos compromete a sobrevivência da classe burguesa, que parasita os trabalhadores.
+
+**III**
+
+A burguesia segue hoje com a mesma lógica nefasta que os serviu durante a ditadura militar e que os serve desde sempre, que é a de colocar seus lucros e seu ódio de classe acima de qualquer coisa, de utilizar a população como se fosse carvão a ser queimado em sua produção de lucro, vejamos alguns exemplos:
+Em 2018, empresários apresentaram um manifesto em que se diziam apoiadores do candidato fascista à presidência, Jair Bolsonaro. Entre os empresários estava, por exemplo, Sergio Leite de Andrade, diretor da Usiminas, empresa siderúrgica de Minas Gerais que, segundo Singer (1989, p. 82), praticamente quintuplicou sua produtividade nos tempos da ditadura, e que continua colocando seus lucros acima da vida de seus funcionários, o fazendo por debaixo dos panos, a fim de proteger o valor de suas ações. 
+Segundo reportagem do The Intercept<a href="#note6" id="note6ref"><sup>6</sup></a>, neste mesmo ano de 2018 foram registrados na empresa 42 Comunicados de Acidente de Trabalho (CATs), que a empresa deve encaminhar ao sindicato e ao Ministério do Trabalho. Tal número estava subestimado; não levava em conta, por exemplo, 34 funcionários hospitalizados em agosto de 2018 por conta de uma explosão em um de seus gasômetros, gerando um abalo na região de 1,86 grau na escala Richter<a href="#note7" id="note7ref"><sup>7</sup></a> e aterrorizando a população local. A empresa, bem à moda da ditadura, esconde também a morte de funcionários em acidentes no local de trabalho. Seu trabalho de ocultar o sofrimento ficou mais fácil após a eleição de Jair Bolsonaro, que já no primeiro dia de seu mandato decidiu extinguir o Ministério do Trabalho. Além disso, o governo decreta que, em tempos de uma pandemia global, a mineração é atividade essencial à vida, dando aval à Usiminas (e a outras empresas de dirigentes de caráter questionável) para continuar arriscando seus funcionários.
+
+
 
 
 <a id="note1" href="#note1ref"><sup>1</sup></a> Para quem tiver estômago, a descrição detalhada da situação dos trabalhadores, muitos deles crianças de até 6 anos, é dada no capítulo 8 de Marx, 2017 
@@ -35,3 +44,11 @@ II
 <a id="note4" href="#note4ref"><sup>4</sup></a>  Conforme a Pesquisa Nacional por Amostra de Domicílios (1968 e 1972), citadas por Singer (1989) 
 
 <a id="note5" href="#note5ref"><sup>5</sup></a>  Disponível em: <https://biblioteca.ibge.gov.br/biblioteca-catalogo?id=720&view=detalhes>. Pode-se observar nestes dados que entre 1950 e 1960 a mortalidade infantil cai acentuadamente, mas aumenta abruptamente nos anos do dito “milagre”
+
+<a id="note6" href="#note6ref"><sup>6</sup></a> Disponível em: <https://theintercept.com/2019/02/17/usiminas-esconde-morte-acidentes-trabalhadores/?comments=1>
+
+<a id="note7" href="#note7ref"><sup>7</sup></a> Disponível em: <https://g1.globo.com/mg/minas-gerais/noticia/2018/08/10/explosao-na-usiminas-provoca-abalo-de-186-graus-na-escala-richter-diz-unb.ghtml>
+
+<a id="note8" href="#note8ref"><sup>8</sup></a> 
+
+<a id="note9" href="#note9ref"><sup>9</sup></a>
