@@ -31,12 +31,18 @@ Em oposição à brutalidade que a narrativa burguesa chama de “milagre”, vi
 **III**
 
 A burguesia segue hoje com a mesma lógica nefasta que os serviu durante a ditadura militar e que os serve desde sempre, que é a de utilizar a população como se fosse carvão a ser queimado em sua produção de lucro, vejamos alguns exemplos:
+
 Em 2018, empresários apresentaram um manifesto em que se diziam apoiadores do candidato fascista à presidência, Jair Bolsonaro. Entre os empresários estava, por exemplo, Sergio Leite de Andrade, diretor da Usiminas, empresa siderúrgica de Minas Gerais que, segundo Singer (1989, p. 82), praticamente quintuplicou sua produtividade durante a ditadura, e que continua colocando seus lucros acima da vida de seus funcionários, o fazendo por debaixo dos panos, a fim de proteger o valor de suas ações.  
+
 Segundo o que foi constatado em reportagem do The Intercept<a href="#note6" id="note6ref"><sup>6</sup></a>, neste mesmo ano de 2018 foram registrados na empresa 42 Comunicados de Acidente de Trabalho (CATs), que a empresa deve encaminhar ao sindicato e ao Ministério do Trabalho. Tal número estava subestimado; não levava em conta, por exemplo, 34 funcionários hospitalizados em agosto de 2018 por conta de uma explosão em um de seus gasômetros, gerando um abalo na região de 1,86 grau na escala Richter<a href="#note7" id="note7ref"><sup>7</sup></a> e aterrorizando a população local. A empresa, bem à moda da ditadura, esconde também a morte de funcionários em acidentes no local de trabalho. A ocultação do sofrimento ficou mais fácil para os dirigentes da Usiminas após a eleição de Jair Bolsonaro, que já no primeiro dia de seu mandato decidiu extinguir o Ministério do Trabalho. Além disso, o governo decreta que, em tempos de uma pandemia global, a mineração é atividade essencial à vida, dando aval à Usiminas (e a outras empresas comandadas de maneira moralmente questionável) para continuar arriscando seus funcionários.
+
 Roberto Justus, que entrou em quarentena logo após menosprezar a quantidade de mortos (que à época eram vinte e cinco), diz que não devemos parar a economia, pois isto geraria uma tragédia, um “problema social sem precedentes, (...) você sabe que muita gente se mata por problemas econômicos”, diz ainda que paralisar a economia agora seria destruir “o que vinha se recuperando” (embora não haja dados que corroborem esta ilusão). Afirmando, em meio ao cantar dos pássaros que se ouve na gravação, que bastaria isolar apenas os que se enquadram como grupo de risco, Roberto Justus parece acreditar que, em um dos países mais desiguais do planeta (OXFAM, 2018; PNUD, 2019), toda família possui um sítio para onde enviar seus idosos.<a href="#note8" id="note8ref"><sup>8</sup></a>
+No dia seguinte à fala de Justus, o dono da rede de restaurantes Madero, Junior Durski, manifestou-se dizendo que “Não podemos [parar] por conta de 5 mil pessoas ou 7 mil pessoas que vão morrer. […] o Brasil tem que continuar trabalhando”<a href="#note9" id="note9ref"><sup>9</sup></a>.
 
 
 
+
+Notas
 
 <a id="note1" href="#note1ref"><sup>1</sup></a> Para quem tiver estômago, a descrição detalhada da situação dos trabalhadores, muitos deles crianças de até 6 anos, é dada no capítulo 8 de Marx, 2017 
 
@@ -52,9 +58,10 @@ Roberto Justus, que entrou em quarentena logo após menosprezar a quantidade de 
 
 <a id="note7" href="#note7ref"><sup>7</sup></a> Disponível em: <https://g1.globo.com/mg/minas-gerais/noticia/2018/08/10/explosao-na-usiminas-provoca-abalo-de-186-graus-na-escala-richter-diz-unb.ghtml>
 
-<a id="note8" href="#note8ref"><sup>8</sup></a> Este trecho trata da fala de Roberto Justus presente em https://www.youtube.com/watch?v=D_T4hlbsX3w
+<a id="note8" href="#note8ref"><sup>8</sup></a> Este trecho trata da fala de Roberto Justus presente em: <https://www.youtube.com/watch?v=D_T4hlbsX3w>
 
-<a id="note9" href="#note9ref"><sup>9</sup></a>
+<a id="note9" href="#note9ref"><sup>9</sup></a> A Fala de Junior Durski está presente em: Disponível em: <https://www.youtube.com/watch?v=OX3MsvbN28c>
+
 
 Referências Bibliográficas
 
