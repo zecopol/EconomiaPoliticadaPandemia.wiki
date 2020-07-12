@@ -50,7 +50,7 @@ Roberto Justus, que entrou em quarentena logo após menosprezar a quantidade de 
 
 <a id="note7" href="#note7ref"><sup>7</sup></a> Disponível em: <https://g1.globo.com/mg/minas-gerais/noticia/2018/08/10/explosao-na-usiminas-provoca-abalo-de-186-graus-na-escala-richter-diz-unb.ghtml>
 
-<a id="note8" href="#note8ref"><sup>8</sup></a> 
+<a id="note8" href="#note8ref"><sup>8</sup></a> Este trecho trata da fala de Roberto Justus presente em https://www.youtube.com/watch?v=D_T4hlbsX3w
 
 <a id="note9" href="#note9ref"><sup>9</sup></a>
 
