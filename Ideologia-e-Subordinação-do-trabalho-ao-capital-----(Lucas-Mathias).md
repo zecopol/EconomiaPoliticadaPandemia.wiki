@@ -1,3 +1,5 @@
+#   Ideologia e Subordinação do trabalho ao capital - análise do discurso burguês em tempos de pandemia
+
   No senso comum, o termo **ideologia** costuma se referir ao conjunto neutro de ideias de um indivíduo ou grupo, que geralmente reflete em uma conduta política. No pensamento de Karl Marx e Friedrich Engels (2007), no entanto, a ideologia é uma palavra que recebe outro significado, passando a se referir a um conjunto bastante específico de idéias que mascaram o real, uma representação falsa do mundo que serve para subjugar os seres humanos às vontades da burguesia, uma classe que detém a posse dos meios de produção e que explora a classe trabalhadora, que não tem outra forma de sobreviver além da venda de sua força de trabalho. 
 
   A ideologia é, portanto, uma mentira que naturaliza o particular, apresentando-o como se fosse universal, com o objetivo de dar legitimidade às estruturas de dominação da classe burguesa sobre a classe trabalhadora. Segundo Foucault (1986, p. 56):
