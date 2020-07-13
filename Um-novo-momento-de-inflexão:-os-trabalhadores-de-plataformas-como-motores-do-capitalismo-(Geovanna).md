@@ -17,6 +17,7 @@ Diante desse cenário é preciso conceber os aspectos e dualidades que existem n
 Abaixo são apresentados dados que embasam a falácia existente na promessa da uberização. O estudo teve como base dados produzidos pela Aliança Bike em julho de 2019 em que foram entrevistados 270 entregadores ciclistas em São Paulo, cidade símbolo do capitalismo. A amostra permitiu  
 
 **editar tabelas como imagem** ---------
+
 Perfil dos entregadores ciclistas- idade
 Faixa de idade	Porcentagem
 Até 19 anos	25%
@@ -51,6 +52,7 @@ Entre 9 e 12h/dia	48,9%	R$1.105,80
 Mais de 12/dia	5,56%	R$995,30
 Não souberam responder	9,63%	-
 Fonte: Aliança Bike- Perfil dos entregadores ciclistas de aplicativos-2019
+
 **editar tabelas como imagem** -------
 
 Por meio desse levantamento da Aliança Bike foi possível traçar um perfil médio dos entregadores que têm nas bicicletas seu principal ferramental para os deslocamentos. Vale aqui a consideração de que o esforço físico nesse modelo de veículo é ainda mais intenso do que em relação aos motociclistas, que também se inserem nesse processo de uberização. As características básicas dos ciclistas entregadores são: “brasileiro, homem, negro, entre 18 e 22 anos de idade e com ensino médio completo, que estava desempregado e agora trabalha todos os dias da semana, de 9 a 10 horas por dia, com ganho médio mensal de R$922,00” (ALIANÇA BIKE, 2019, p. 6).
