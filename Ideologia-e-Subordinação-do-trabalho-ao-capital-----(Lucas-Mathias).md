@@ -38,7 +38,7 @@ Segundo o que foi constatado em reportagem do The Intercept<a href="#note6" id="
 
 Em março muitos empresários já tinham suas próprias conclusões a respeito das medidas contra o coronavírus, indo na contramão dos anos de estudo de especialistas em virologia. Roberto Justus, que entrou em quarentena logo após menosprezar a mortalidade do novo coronavírus, diz que não devemos parar a economia, pois isto “geraria uma tragédia”, um “problema social sem precedentes, (...) você sabe que muita gente se mata por problemas econômicos”, diz ainda que paralisar a economia agora seria destruir “o que vinha se recuperando” (embora não haja dados que corroborem esta ilusão). Ao afirmar, em meio ao cantar dos pássaros que se ouve na gravação, que bastaria isolar apenas os que se enquadram como grupo de risco, Roberto Justus parece acreditar que, em um dos países mais desiguais do planeta (OXFAM, 2018; PNUD, 2019), toda família possui um sítio para onde enviar seus idosos (ou quem sabe ele simplesmente não se importe). Talvez por isso ele chame de “histeria” qualquer medida tomada para proteger a vida do povo trabalhador<a href="#note8" id="note8ref"><sup>8</sup></a>.
 
-O dono da rede de restaurantes Madero, Junior Durski, manifestou-se dizendo que “Não podemos [parar] por conta de 5 mil pessoas ou 7 mil pessoas que vão morrer. […] o Brasil tem que continuar trabalhando”<a href="#note9" id="note9ref"><sup>9</sup></a>; ele estima, baseado em nada, que até 400 mil pessoas podem morrer de fome nos próximos anos em decorrência da catástrofe econômica que supostamente seria causada pelo _lockdown_ adotado pelos governadores. Luciano Hang, bilionário dono da rede de lojas de varejo Havan, segue na mesma linha dos demais, utilizando também a palavra “histeria” para descrever as medidas dos governadores com relação ao novo coronavírus<a href="#note9" id="note9ref"><sup>9</sup></a>. O que ele chama de "provas" que fundamentam sua opinião não passa de um conjunto de falácias e comparações esdrúxulas reúnidas em uma folha de papel a fim de defender que a real catástrofe viria do não atendimento às suas vontades, já que ele poderia demitir mais de 20 mil funcionários.  
+O dono da rede de restaurantes Madero, Junior Durski, manifestou-se dizendo que “Não podemos [parar] por conta de 5 mil pessoas ou 7 mil pessoas que vão morrer. […] o Brasil tem que continuar trabalhando”<a href="#note9" id="note9ref"><sup>9</sup></a>; ele estima, baseado em nada, que até 400 mil pessoas podem morrer de fome nos próximos anos em decorrência da catástrofe econômica que supostamente seria causada pelo _lockdown_ adotado pelos governadores. Luciano Hang, bilionário dono da rede de lojas de varejo Havan, segue na mesma linha dos demais, utilizando também a palavra “histeria” para descrever as medidas dos governadores com relação ao novo coronavírus<a href="#note10" id="note10ref"><sup>10</sup></a>. O que ele chama de "provas" que fundamentam sua opinião não passa de um conjunto de falácias e comparações esdrúxulas reúnidas em uma folha de papel a fim de defender que a real catástrofe viria do não atendimento às suas vontades, já que ele poderia demitir mais de 20 mil funcionários.  
 
 
 
@@ -60,10 +60,11 @@ Notas
 
 <a id="note7" href="#note7ref"><sup>7</sup></a> Disponível em: <https://g1.globo.com/mg/minas-gerais/noticia/2018/08/10/explosao-na-usiminas-provoca-abalo-de-186-graus-na-escala-richter-diz-unb.ghtml>
 
-<a id="note8" href="#note8ref"><sup>8</sup></a> Este trecho trata da fala de Roberto Justus presente em: <https://www.youtube.com/watch?v=D_T4hlbsX3w>
+<a id="note8" href="#note8ref"><sup>8</sup></a> A fala de Roberto Justus está presente em: <https://www.youtube.com/watch?v=D_T4hlbsX3w>
 
-<a id="note9" href="#note9ref"><sup>9</sup></a> A Fala de Junior Durski está presente em: Disponível em: <https://www.youtube.com/watch?v=OX3MsvbN28c>
+<a id="note9" href="#note9ref"><sup>9</sup></a> A fala de Junior Durski está presente em: <https://www.youtube.com/watch?v=OX3MsvbN28c>
 
+<a id="note10" href="#note10ref"><sup>10</sup></a> A fala de Luciano Hang está presente em: <https://www.youtube.com/watch?v=T_WZ10hS9bs>
 
 Referências Bibliográficas
 
