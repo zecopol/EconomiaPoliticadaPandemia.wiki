@@ -1,18 +1,18 @@
 #   Ideologia e Subordinação do trabalho ao capital - análise do discurso burguês em tempos de pandemia
 
-  No senso comum, o termo **ideologia** costuma se referir ao conjunto neutro de ideias de um indivíduo ou grupo, que geralmente reflete em uma conduta política. No pensamento de Karl Marx e Friedrich Engels (2007), no entanto, a ideologia é uma palavra que recebe outro significado, passando a se referir a um conjunto bastante específico de idéias que mascaram o real, uma representação falsa do mundo que serve para subjugar os seres humanos às vontades da burguesia, uma classe que detém a posse dos meios de produção e que explora a classe trabalhadora, que não tem outra forma de sobreviver além da venda de sua força de trabalho. 
+  No senso comum, o termo **ideologia** costuma se referir ao conjunto neutro de ideias de um indivíduo ou grupo, que geralmente reflete em uma conduta política. No pensamento de Karl Marx e Friedrich Engels (1998), no entanto, a ideologia é uma palavra que recebe outro significado, passando a se referir a um conjunto bastante específico de idéias que mascaram o real, uma representação falsa do mundo que serve para subjugar os seres humanos às vontades da burguesia, uma classe que detém a posse dos meios de produção e que explora a classe trabalhadora, sendo que esta última não tem outra forma de sobreviver que não seja por meio da venda de sua própria força de trabalho. 
 
   A ideologia é, portanto, uma mentira que naturaliza o particular, apresentando-o como se fosse universal, com o objetivo de dar legitimidade às estruturas de dominação da classe burguesa sobre a classe trabalhadora. Segundo Foucault (1986, p. 56):
 
 > (...) Os discursos são feitos de signos; mas o que fazem é mais que utilizar esses signos para designar coisas. É esse  “mais” que os torna irredutíveis à língua e ao ato da fala. É esse “mais” que é preciso fazer aparecer e que é preciso descrever. 
 
-  Assim, no caso do discurso burguês, aquilo que se esconde por trás dos signos é justamente a ideologia, é a intenção de fazer parecer que não há alternativa, que não há outra economia que não a capitalista, que a única racionalidade que existe é a burguesa, que a única liberdade é a de comércio, e que o interesse da burguesia, de alguma misteriosa forma, traz qualquer benefício para o povo trabalhador.
+  Assim, no caso do discurso burguês, aquilo que se esconde por trás dos signos é justamente a ideologia, é a intenção de fazer parecer que não há alternativa, que não há outra economia que não a das trocas capitalistas, que a única racionalidade que existe é a burguesa, que a única liberdade é a de comércio. A ideologia busca fazer com que se internalize uma noção de mundo segundo a qual os interesses da burguesia, de alguma misteriosa forma, trazem qualquer benefício para o povo trabalhador.
 
   Sendo assim, seríamos todos vítimas da ideologia, pois ela controla e limita nossos pensamentos, nossa subjetividade, impõe o que é possível ou desejável e, com isso, controla e limita também o horizonte de ação política, tolhendo nossa capacidade de sonhar. A ideologia submete às suas vontades o Estado e a sociedade. Exemplos diversos podem ser dados e, mesmo nos mais antigos, o seu conteúdo ideológico continua atual. Tendo isto em vista, o objetivo do presente ensaio é fazer uma exposição e uma reflexão acerca do discurso ideológico, fazendo um breve panorama histórico para então focar no que observa em tempos de pandemia no Brasil.
 
 **II**
 
-  Na Inglaterra de meados do século XIX, segundo Marx (2017), era comum o prolongamento da jornada de trabalho para além dos “limites do dia natural”. Devido à sede da classe capitalista por trabalho vivo (haja vista o fato de que a força de trabalho é a única criadora de valor), era adotado um sistema de revezamento de maneira tal que o processo de produção fosse mantido durante as 24 horas do dia, no qual mesmo crianças eram empregadas em jornadas que duravam em torno de 20 horas. Os exemplos de exploração dos trabalhadores são brutais <a href="#note1" id="note1ref"><sup>1</sup></a>, mas a classe capitalista silencia sobre seus abusos, e trata qualquer discussão a respeito da regulamentação do trabalho com a mesma canalhice com que trata hoje: alega que o aumento dos custos tornaria a produção impossível. Hoje, o mesmo discurso persiste, agora com o aval daqueles que caíram no conto de que “também é difícil ser patrão”. 
+  Na Inglaterra de meados do século XIX, segundo Marx (2017), era comum o prolongamento da jornada de trabalho para além dos “limites do dia natural”. Devido à sede da classe capitalista por trabalho vivo (haja vista o fato de que a força de trabalho é a única criadora de valor), era adotado um sistema de revezamento de maneira tal que o processo de produção fosse mantido durante as 24 horas do dia, no qual mesmo crianças eram empregadas em jornadas que duravam em torno de 20 horas. Os exemplos de exploração dos trabalhadores são brutais <a href="#note1" id="note1ref"><sup>1</sup></a>, mas a classe capitalista desde então silencia sobre seus abusos, e trata qualquer discussão a respeito da regulamentação do trabalho de uma forma que continua atual: alegam que o aumento dos custos tornaria a produção impossível. Hoje, o mesmo discurso persiste, agora com o aval daqueles que caíram no conto de que “também é difícil ser patrão”, passando a conferir legitimidade à própria exploração. 
 
   Nos Estados Unidos, desde a Grande Depressão de 1929, o governo adota medidas de proteção de suas grandes empresas financeiras dentro da lógica do Too Big to Fail (grande demais para fracassar). Tal idéia parte do princípio de que certas instituições financeiras são interligadas de tal forma com o resto da economia que seu colapso seria catastrófico para todo o sistema econômico (e a ideologia nos esconde questões sobre a real necessidade de grandes instituições das finanças capitalistas na nossa vida, e se não podíamos viver de outra forma).
 
@@ -75,9 +75,13 @@ Notas
 
 <a id="note10" href="#note10ref"><sup>10</sup></a> A fala de Luciano Hang está presente em: <https://www.youtube.com/watch?v=T_WZ10hS9bs>
 
-Referências Bibliográficas
+**Referências Bibliográficas**
 
 FOGEL, Kathy; MORCK, Randall; YEUNG, Bernard. Big business stability and economic growth: Is what's good for General Motors good for America?. Journal of Financial Economics, v. 89, n. 1, p. 83-108, 2008.
+
+MARX, Karl. **O Capital**: crítica da economia política - livro I: o processo de produção do capital. São Paulo: Boitempo, 2017.
+
+MARX, Karl; ENGELS, Friedrich. **A Ideologia Alemã**. São Paulo, Martins Fontes, 1998.
 
 OXFAM. País estagnado: um retrato das desigualdades brasileiras, 2018
 
