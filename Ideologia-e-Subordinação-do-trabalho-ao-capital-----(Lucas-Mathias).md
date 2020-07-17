@@ -8,7 +8,7 @@
 
   Assim, no caso do discurso burguês, aquilo que se esconde por trás dos signos é justamente a ideologia, é a intenção de fazer parecer que não há alternativa, que não há outra economia que não a das trocas capitalistas, que a única racionalidade que existe é a burguesa, que a única liberdade é a de comércio. A ideologia busca fazer com que se internalize uma noção de mundo segundo a qual os benefícios que se dá à burguesia, de alguma misteriosa forma, transformam-se em benefício para o povo trabalhador.
 
-  Nas palavras de Žižek (1996), a ideologia é uma “matriz geradora que regula a relação entre o visível e o invisível, o imaginável e o inimaginável. bem como as mudanças nessa relação”. Sendo assim, seríamos todos vítimas da ideologia, pois ela controla e limita nossos pensamentos, nossa subjetividade, impõe o que é possível ou desejável e, com isso, controla e limita também o horizonte de ação política, tolhendo nossa capacidade de sonhar; ela submete o Estado e a sociedade às vontades da burguesia. Exemplos diversos podem ser dados e, mesmo nos mais antigos, o seu conteúdo ideológico e sua forma continuam atuais. Tendo isto em vista, o objetivo do presente ensaio é fazer uma exposição e uma reflexão acerca do discurso ideológico, fazendo um breve panorama histórico para então focar no que observa em tempos de pandemia no Brasil.
+  Nas palavras de Žižek (1996), a ideologia é “matriz geradora que regula a relação entre o visível e o invisível, o imaginável e o inimaginável, bem como as mudanças nessa relação”. Sendo assim, seríamos todos vítimas da ideologia, pois ela controla e limita nossos pensamentos, nossa subjetividade, impõe o que é possível ou desejável e, com isso, controla e limita também o horizonte de ação política, tolhendo nossa capacidade de sonhar. Ela submete também o Estado às vontades da burguesia, de forma que, na interpretação de Gramsci (2000, p. 331), o Estado passa a ser constituído por “[...] todo o complexo de atividades práticas e teóricas com os quais a classe dirigente não só justifica e mantém o seu domínio, mas consegue obter o consenso ativo dos governados”. Exemplos diversos podem ser dados e, mesmo nos mais antigos, o seu conteúdo ideológico e sua forma continuam atuais. Tendo isto em vista, o objetivo do presente ensaio é fazer uma exposição e uma reflexão acerca do discurso ideológico, fazendo um breve panorama histórico para então focar no que observa em tempos de pandemia no Brasil.
 
 **II**
 
@@ -90,6 +90,8 @@ Notas
 **Referências Bibliográficas**
 
 FOGEL, Kathy; MORCK, Randall; YEUNG, Bernard. Big business stability and economic growth: Is what's good for General Motors good for America?. Journal of Financial Economics, v. 89, n. 1, p. 83-108, 2008.
+
+GRAMSCI, A . **Cadernos do cárcere**, volume 3. Trad. de Carlos Nelson Coutinho com a colaboração de Luiz Sergio Henriques e Marco Aurélio Nogueira. Rio de Janeiro: Civilização Brasileira, 2000.
 
 IBGE: Pesquisa Nacional por Amostra de Domicílios (PNAD) Contínua. 2019, disponível em: <https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/25092-pnad-continua-taxa-de-desocupacao-e-de-12-0-e-taxa-de-subutilizacao-e-24-8-no-trimestre-encerrado-em-junho-de-2019> 
 
