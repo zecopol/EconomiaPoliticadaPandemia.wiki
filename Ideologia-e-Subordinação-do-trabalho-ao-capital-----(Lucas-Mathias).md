@@ -91,6 +91,8 @@ Notas
 
 FOGEL, Kathy; MORCK, Randall; YEUNG, Bernard. Big business stability and economic growth: Is what's good for General Motors good for America?. Journal of Financial Economics, v. 89, n. 1, p. 83-108, 2008.
 
+IBGE: Pesquisa Nacional por Amostra de Domicílios (PNAD) Contínua. 2019, disponível em: <https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/25092-pnad-continua-taxa-de-desocupacao-e-de-12-0-e-taxa-de-subutilizacao-e-24-8-no-trimestre-encerrado-em-junho-de-2019> 
+
 MARX, Karl. **O Capital**: crítica da economia política - livro I: o processo de produção do capital. São Paulo: Boitempo, 2017.
 
 MARX, Karl; ENGELS, Friedrich. **A Ideologia Alemã**. São Paulo, Martins Fontes, 1998.
@@ -98,3 +100,7 @@ MARX, Karl; ENGELS, Friedrich. **A Ideologia Alemã**. São Paulo, Martins Fonte
 OXFAM. País estagnado: um retrato das desigualdades brasileiras, 2018
 
 PNUD - Programa das Nações Unidas para o Desenvolvimento. Relatório do Desenvolvimento Humano 2019. 2019. Disponível em: <http://hdr.undp.org/sites/default/files/hdr_2019_pt.pdf>
+
+SIMIONATTO, Ivete; COSTA, Carolina Rodrigues. Como os dominantes dominam: o caso da bancada ruralista. **Temporalis**, v. 12, n. 24, p. 215-237, 2012.
+
+ŽIŽEK, Slavoj. O espectro da ideologia. **Um mapa da ideologia**. Rio de Janeiro: Contraponto, p. 7-38, 1996.
