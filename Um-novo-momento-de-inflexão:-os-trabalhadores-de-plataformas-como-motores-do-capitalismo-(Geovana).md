@@ -1,5 +1,7 @@
 Resumo: 
 Esse breve ensaio busca apresentar uma relação entre os trabalhadores de plataforma e as teorias sobre flexibilização e precarização do trabalho. A ideia está voltada a observar, por meio de pesquisas de grupos voltados a entender essa classe, qual o perfil desses indivíduos e como, dentro da organização capitalista, esses são agentes expostos aos riscos da pandemia e de um sistema de trabalho que retira direitos e se apresenta como futuro.
+
+***
   
 
 **Os entregadores como personagens de um arranjo entre precarização, flexibilidade e o capital**
