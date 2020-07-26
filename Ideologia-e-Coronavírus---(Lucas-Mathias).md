@@ -91,16 +91,7 @@ Benakouche (1980) propõe uma periodização do capitalismo baseada nos regimes 
 
 Os trabalhadores de plataforma são aqueles que têm sua atividade ditada por um aplicativo, seu trabalho não tem determinação de horas, eles podem ser convocados a qualquer momento, devendo estar disponíveis sempre, e recebem apenas pelo trabalho realizado, enquadrando-se na categoria descrita por Marx (2017) como sendo a do "salário por peça"; forma esta que, segundo o autor, é a mais sujeita a fraudes capitalistas, além de ser aquela na qual a exploração se efetiva "mediante a exploração do trabalhador pelo trabalhador" (Marx, 2017, p. ). Esta mudança na forma de contratação é nomeada também a partir de seu caso mais emplemático: _uberização_. O trabalho por meio de aplicativos é um processo no qual os aplicativos não reconhecem nenhum vínculo empregatício com os trabalhadores, que trabalham sem nenhuma garantia de segurança, estabilidade, e sem direitos, tal processo é disfarçado por termos como "empreendedor de si" ou "burguês-de-si-mesmo", retirados de literatura corporativa barata escrita por sicofantas da servidão ao capital. 
 
-A luta de classes envolvida nos trabalhos de plataforma se acirram durante a pandemia. Motoristas e entregadores de aplicativos arriscam suas vidas para servir aos membros das classes média e alta. Hoje, dia 25 de julho, a segunda greve de entregadores de aplicativos é organizada durante a pandemia, pedindo por melhores salários e por melhores condições de trabalho. “Antes da pandemia, a gente já vivia um pandemônio”, diz Paulo “Galo”, do movimento Entregadores Antifascistas<a href="#note17" id="note17ref"><sup>17</sup></a>.
-
-finalizar falando dos trabalhadores de plataforma, da luta de classe que isso envolve, das greves de entregadores de aplicativo, e de quem no fim das contas vai se apropriar das mudanças que estão por vir. todos dizem que o mundo não será mais o mesmo, mas o novo mundo será um diferente para que nada mude, ou a classe trabalhadora se apropriará de seu futuro?
-
-
-
-
-
-
-
+A luta de classes envolvida nos trabalhos de plataforma se acirram durante a pandemia, durante a qual o uso dos aplicativos apresentou um expressivo crescimento<a href="#note17" id="note17ref"><sup>17</sup></a>, colocando motoristas e entregadores de aplicativos em situação de risco para servir aos membros das classes média e alta. Hoje, dia 25 de julho, a segunda greve de entregadores de aplicativos é organizada durante a pandemia, pedindo por melhores salários e por melhores condições de trabalho. “Antes da pandemia, a gente já vivia um pandemônio”, diz Paulo “Galo”, do movimento Entregadores Antifascistas<a href="#note18" id="note18ref"><sup>18</sup></a>. O melhor que podemos esperar para o futuro é a volta ao pandemônio? Diversos autores defendem que o mundo não voltará a ser o que era antes, é momento da classe trabalhadora como um todo seguir o exemplo dos entregadores de aplicativos e lutar a fim de se apropriar das rédeas de seu próprio futuro. 
 
 
 
@@ -110,8 +101,6 @@ Notas
 <a id="note1" href="#note1ref"><sup>1</sup></a> Para quem tiver estômago, a descrição detalhada da situação dos trabalhadores, muitos deles crianças de até 6 anos, é dada no capítulo 8 de Marx, 2017 
 
 <a id="note2" href="#note2ref"><sup>2</sup></a> Fogel, Morck, e Yeung, 2008, fazem uma discussão a respeito do conflito de interesses entre grandes empresas e nações
-
-<a id="note3" href="#note3ref"><sup>3</sup></a> 
 
 <a id="note3" href="#note3ref"><sup>3</sup></a>  Conforme a Pesquisa Nacional por Amostra de Domicílios (1968 e 1972), citadas por Singer (1989) 
 
@@ -141,7 +130,10 @@ Notas
 
 <a id="note16" href="#note16ref"><sup>16</sup></a> Disponível em: https://exame.com/negocios/sindicato-acusa-itau-de-demitir-funcionario-por-ser-gay/#:~:text=S%C3%A3o%20Paulo%20%E2%80%93%20O%20Banco%20Ita%C3%BA,ele%20ter%20se%20assumido%20gay.&text=O%20banco%20diz%20n%C3%A3o%20ter,dentro%20ou%20fora%20da%20institui%C3%A7%C3%A3o.
 
-<a id="note17" href="#note17ref"><sup>17</sup></a>https://reporterbrasil.org.br/2020/07/entregadores-e-motoristas-de-apps-denunciam-falhas-no-pagamento-de-licencas-por-covid-19/
+<a id="note17" href="#note17ref"><sup>17</sup></a> Segundo a pesquisa Panorama Mobile Time/Opinion Box – Comércio móvel no Brasil –
+Abril de 2020(disponível em: <https://github.com/zecopol/EconomiaPoliticadaPandemia/blob/master/panorama-m-commerce-abr2020.pdf>), aplicativos como Wish, Ifood, e Amazon apresentaram um expressivo crescimento no Brasil.
+
+<a id="note18" href="#note18ref"><sup>18</sup></a> Disponível em: https://reporterbrasil.org.br/2020/07/entregadores-e-motoristas-de-apps-denunciam-falhas-no-pagamento-de-licencas-por-covid-19/
 
 **Referências Bibliográficas**
 
