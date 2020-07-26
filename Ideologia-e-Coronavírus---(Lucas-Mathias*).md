@@ -1,6 +1,6 @@
 #   Ideologia e Coronavírus - como o discurso burguês quer nos convencer de que somos todos matáveis
 
-* Lucas Mathias Ribeiro - Mestrando em Economia Política Mundial/ EPM-UFABC
+***** Lucas Mathias Ribeiro - Mestrando em Economia Política Mundial/ EPM-UFABC
 
   No senso comum, o termo **ideologia** costuma se referir ao conjunto neutro de ideias de um indivíduo ou grupo, que geralmente reflete em uma conduta política. No pensamento de Karl Marx e Friedrich Engels (1998), no entanto, a ideologia é uma palavra que recebe outro significado, passando a se referir a um conjunto bastante específico de idéias que mascaram o real, uma representação falsa do mundo que serve para subjugar os seres humanos às vontades da burguesia, uma classe que detém a posse dos meios de produção e que explora a classe trabalhadora, sendo que esta última não tem outra forma de sobreviver que não seja por meio da venda de sua própria força de trabalho. 
 
