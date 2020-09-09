@@ -30,13 +30,55 @@ Diante desse cenário é preciso conceber os aspectos e dualidades que existem n
 
 Abaixo são apresentados dados que embasam a falácia existente na promessa da uberização. O estudo teve como base dados produzidos pela Aliança Bike em julho de 2019 em que foram entrevistados 270 entregadores ciclistas em São Paulo, cidade símbolo do capitalismo. A amostra permitiu traçar um perfil desses entregadores. Cabe ressaltar que as pesquisas com o intuito de levantar aspectos comuns e condições de trabalho dessa categoria navegam por um universo com dados em construção, nos quais os resultados, como os apresentados abaixo, são construídos por meio de amostragens. 
 	
->tabela 1<
+**TABELA 1- Perfil dos entregadores ciclistas- Idade**
 
->tabela 2<
+|Faixa de idade	|Porcentagem |
+|---------------|------------|
+|Até 19 anos	|  25%       |
+|Até 22 anos	|  50%       |
+|Até 27 anos	|  75%       |
+|Média de idade	|  24 anos   |
 
->tabela 3<
+Fonte: Aliança Bike- Perfil dos entregadores ciclistas de aplicativos-2019
 
->tabela 4<
+**TABELA 2- Perfil dos entregadores ciclistas- Escolaridade**
+
+|Escolaridade	|Porcentagem|
+|---------------|-----------|
+|Ensino Fundamental Completo|	40%|
+|Ensino Médio Completo|	53%|
+|Nível Superior|	4%|
+|Pós- Graduação|	1%|
+|Não possuem instrução|	2%|
+|Estudam atualmente|16%|
+
+Fonte: Aliança Bike- Perfil dos entregadores ciclistas de aplicativos-2019
+
+
+**TABELA 3- Perfil dos entregadores ciclistas- Jornada de trabalho**
+|Quantidade de dias na semana|	Porcentagem|
+|-------|------|
+|7 dias/semana	|57%|
+|6 dias/semana	|24%|
+|5 dias/semana	|11%|
+|2 a 4 dias/semana|8%|
+
+Fonte: Aliança Bike- Perfil dos entregadores ciclistas de aplicativos-2019
+
+
+
+**TABELA 4- Perfil dos entregadores ciclistas- Horas trabalhadas/dia e rendimentos médios**
+
+|Horas trabalhadas/dia	|Porcentagem|	Rendimentos Médios Mensais|
+|----|----|----|
+|Até 5h/dia	|7,04%|	R$466,20|
+|Entre 6 e 8h/dia|	32,5%	|R$752,90|
+|Entre 9 e 12h/dia|	48,9%	|R$1.105,80|
+|Mais de 12/dia|	5,56%	|R$995,30|
+|Não souberam responder	|9,63%|	-|
+
+Fonte: Aliança Bike- Perfil dos entregadores ciclistas de aplicativos-2019
+
 
 Por meio desse levantamento da Aliança Bike foi possível traçar um perfil médio dos entregadores que têm nas bicicletas seu principal ferramental para os deslocamentos. Vale aqui a consideração de que o esforço físico nesse modelo de veículo é ainda mais intenso do que em relação aos motociclistas, que também se inserem nesse processo de uberização. As características básicas dos ciclistas entregadores são: “brasileiro, homem, negro, entre 18 e 22 anos de idade e com ensino médio completo, que estava desempregado e agora trabalha todos os dias da semana, de 9 a 10 horas por dia, com ganho médio mensal de R$922,00” (ALIANÇA BIKE, 2019, p. 6).
 
@@ -44,15 +86,56 @@ Uma outra pesquisa realizada em meio à pandemia do Covid-19 pelo REMIR-Trabalho
 
 Com base em 252 questionários aplicados em 26 cidades brasileiras destacam-se os dados abaixo:
 
->tabela 5<
+**TABELA 5- Perfil dos entregadores em meio a Pandemia do Covid-19 – idade**
+|Faixa de idade	|Porcentagem|
+|---|---|
+|Até 24 anos|	15%|
+|Entre 25 e 34 anos|	47,6%|
+|Entre 35 e 44 anos|	33,3%|
+|Mais de 44 anos	|4%|
 
->tabela 6<
+Fonte: REMIR-Trabalho: Os entregadores por aplicativo durante a COVID-19
 
->tabela 7<
+**TABELA 6- Perfil dos entregadores em meio a Pandemia do Covid-19 – Plataformas utilizadas**
 
->tabela 8<
+|Quantidade de plataformas utilizadas|	Porcentagem|
+|---|---|
+|1|	25%|
+|2 ou mais|	75%|
 
->tabela 9<
+Fonte: REMIR-Trabalho: Os entregadores por aplicativo durante a COVID-19
+
+
+**TABELA 7- Perfil dos entregadores em meio a Pandemia do Covid-19 – Tempo de trabalho antes e durante a Pandemia do Covid-19**
+
+|Quantidade horas/dia	|Antes da Pandemia|	Durante a Pandemia|
+|---|---|---|
+|Entre 4 e 8 horas|	40,5%|	43,7%|
+|Entre 9 e mais de 15 horas|	59,5%|	56,4%|
+
+Fonte: REMIR-Trabalho: Os entregadores por aplicativo durante a COVID-19
+
+
+**TABELA 8- Perfil dos entregadores em meio a Pandemia do Covid-19 – Tempo de trabalho durante a Pandemia** 
+
+|Quantidade dias/semana|	Durante a Pandemia|
+|---|---|
+|7 dias na semana|	52%|
+|6 dias na semana|	25,4%|
+
+Fonte: REMIR-Trabalho: Os entregadores por aplicativo durante a COVID-19
+
+
+**TABELA 9- Perfil dos entregadores em meio a Pandemia do Covid-19 – Remuneração antes e durante a Pandemia**
+
+|Faixa de remuneração semanal|	Antes da Pandemia|	Durante a Pandemia|
+|---|---|---|
+|Até R$520,00|	49,9%|	25,4%|
+|Acima de R$780,00|	27,1%|	8,6%|
+|Acima de R$1040,00|	9,5%|	2,2%|
+
+Fonte: REMIR-Trabalho: Os entregadores por aplicativo durante a COVID-19
+
 
 
 Esses dados demonstram como a situação pandêmica criou um choque nesses trabalhadores, que atuam praticamente de maneira ininterrupta (TABELA 8) e precisam oferecer sua força de trabalho, em maioria, para mais de um serviço de plataforma (TABELA 6) para alcançar uma queda nos rendimentos como apresentado até aqui (TABELA 9). 
